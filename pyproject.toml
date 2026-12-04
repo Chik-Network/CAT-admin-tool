@@ -22,7 +22,7 @@ classifiers = [
     "Topic :: Security :: Cryptography",
 ]
 dependencies = [
-    "chik-blockchain @ git+https://github.com/Chik-Network/chik-blockchain@03a1cc10ae4cdff83aa370b4904e19c7a2042cbe",
+    "chik-blockchain==2.7.6",
 ]
 optional-dependencies = { dev = [
     "pytest",
